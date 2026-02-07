@@ -1,0 +1,1069 @@
+.header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.header.scrolled {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.12);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* Logo Section */
+.logoSection {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoIcon {
+  position: relative;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoGradient {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 50%, #ffa500 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(255, 117, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.logoIcon:hover .logoGradient {
+  transform: rotate(15deg);
+  box-shadow: 0 6px 20px rgba(255, 117, 0, 0.3);
+}
+
+.logoToolIcon {
+  font-size: 24px;
+  color: white;
+  stroke-width: 2;
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandName {
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 50%, #ffa500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin: 0;
+  line-height: 1;
+}
+
+.tagline {
+  color: #666;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 4px;
+  letter-spacing: 0.3px;
+}
+
+/* Desktop Navigation */
+.navDesktop {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0 40px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navItemWrapper {
+  position: relative;
+}
+
+.navLink {
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.navLink:hover {
+  color: #ff7500;
+  background: rgba(255, 117, 0, 0.05);
+}
+
+.navLink.activeLink {
+  color: #ff7500;
+  background: rgba(255, 117, 0, 0.08);
+}
+
+.navLinkWithDropdown {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dropdownIcon {
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+/* Services Dropdown */
+.servicesDropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  margin-top: 8px;
+  padding: 24px;
+  z-index: 1001;
+  border: 1px solid rgba(255, 117, 0, 0.1);
+}
+
+.dropdownGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.serviceCategory {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.serviceCategory:hover {
+  border-color: #ff7500;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(255, 117, 0, 0.1);
+}
+
+.serviceCategoryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.serviceCategoryMain {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.serviceCategoryIcon {
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 117, 0, 0.08);
+  border-radius: 8px;
+  color: #ff7500;
+}
+
+.serviceCategoryName {
+  font-weight: 600;
+  font-size: 15px;
+  color: #333;
+  flex: 1;
+}
+
+.expandButton {
+  background: rgba(255, 117, 0, 0.1);
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #ff7500;
+  transition: all 0.2s ease;
+}
+
+.expandButton:hover {
+  background: rgba(255, 117, 0, 0.2);
+}
+
+.expandIcon {
+  font-size: 16px;
+  stroke-width: 3;
+}
+
+.subServicesList {
+  margin-top: 16px;
+  padding-left: 52px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 12px;
+}
+
+.subServiceItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  color: #666;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+.subServiceItem:hover {
+  color: #ff7500;
+  background: rgba(255, 117, 0, 0.05);
+}
+
+.subServiceDot {
+  color: #ff7500;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.subServiceArrow {
+  margin-left: auto;
+  font-size: 14px;
+  opacity: 0.7;
+  transition: transform 0.2s ease;
+}
+
+.subServiceItem:hover .subServiceArrow {
+  transform: translateX(4px);
+  opacity: 1;
+}
+
+.dropdownFooter {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.viewAllBtn {
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 100%);
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 117, 0, 0.2);
+}
+
+.viewAllBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 117, 0, 0.3);
+}
+
+/* Right Section */
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(255, 117, 0, 0.05);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.location:hover {
+  background: rgba(255, 117, 0, 0.1);
+}
+
+.locationIcon {
+  color: #ff7500;
+  font-size: 18px;
+  stroke-width: 2.5;
+}
+
+.locationText {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff7500;
+  white-space: nowrap;
+}
+
+/* Search Container */
+.searchContainer {
+  position: relative;
+  flex: 1;
+  max-width: 400px;
+}
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  color: #999;
+  font-size: 18px;
+  stroke-width: 2.5;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 12px 20px 12px 48px;
+  border: 2px solid #f0f0f0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  background: #fff;
+  transition: all 0.2s ease;
+  color: #333;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #ff7500;
+  box-shadow: 0 0 0 3px rgba(255, 117, 0, 0.1);
+}
+
+.searchInput::placeholder {
+  color: #999;
+}
+
+.searchSuggestions {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  z-index: 1001;
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+}
+
+.suggestionsHeader {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #fafafa;
+}
+
+.suggestionItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.suggestionItem:last-child {
+  border-bottom: none;
+}
+
+.suggestionItem:hover {
+  background: rgba(255, 117, 0, 0.05);
+}
+
+.suggestionIcon {
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 117, 0, 0.08);
+  border-radius: 8px;
+  color: #ff7500;
+}
+
+.suggestionContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.suggestionText {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.subServices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.subService {
+  background: rgba(255, 117, 0, 0.05);
+  color: #ff7500;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.moreSubServices {
+  color: #999;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.chevronRight {
+  color: #999;
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.suggestionItem:hover .chevronRight {
+  transform: translateX(4px);
+  color: #ff7500;
+}
+
+/* Auth Section */
+.authSection {
+  display: flex;
+  align-items: center;
+}
+
+.loginBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 117, 0, 0.2);
+}
+
+.loginBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 117, 0, 0.3);
+}
+
+.loginIcon {
+  font-size: 18px;
+  stroke-width: 2.5;
+}
+
+.userProfile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.userAvatar {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.userAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.userIcon {
+  color: white;
+  font-size: 20px;
+  stroke-width: 2.5;
+}
+
+.notificationBadge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #ff4757;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  border: 2px solid white;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.userName {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  white-space: nowrap;
+}
+
+/* Menu Toggle */
+.menuToggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.menuToggle:hover {
+  color: #ff7500;
+  background: rgba(255, 117, 0, 0.05);
+}
+
+/* Mobile Styles */
+@media (max-width: 1200px) {
+  .navDesktop {
+    display: none;
+  }
+  
+  .menuToggle {
+    display: block;
+  }
+  
+  .rightSection {
+    gap: 16px;
+  }
+  
+  .location {
+    display: none;
+  }
+  
+  .searchContainer {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+    height: 64px;
+  }
+  
+  .brandName {
+    font-size: 22px;
+  }
+  
+  .logoIcon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .logoToolIcon {
+    font-size: 22px;
+  }
+  
+  .searchContainer {
+    display: none;
+  }
+  
+  .loginBtn span {
+    display: none;
+  }
+  
+  .loginBtn {
+    padding: 10px;
+  }
+}
+
+/* Mobile Overlay */
+.mobileOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  animation: fadeIn 0.2s ease;
+}
+
+.mobileMenu {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 90%;
+  max-width: 400px;
+  height: 100vh;
+  background: white;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.mobileHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.mobileLogo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.mobileBrandName {
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.closeMenu {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.closeMenu:hover {
+  color: #ff7500;
+  background: rgba(255, 117, 0, 0.05);
+}
+
+.mobileLocation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 24px;
+  background: rgba(255, 117, 0, 0.05);
+  margin: 0 24px;
+  margin-top: 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff7500;
+}
+
+.mobileLocation svg {
+  stroke-width: 2.5;
+}
+
+.mobileSearch {
+  padding: 16px 24px;
+}
+
+.mobileSearchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.mobileSearchIcon {
+  position: absolute;
+  left: 16px;
+  color: #999;
+  font-size: 18px;
+  stroke-width: 2.5;
+}
+
+.mobileSearchInput {
+  width: 100%;
+  padding: 14px 20px 14px 48px;
+  border: 2px solid #f0f0f0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  background: #fff;
+  transition: all 0.2s ease;
+  color: #333;
+}
+
+.mobileSearchInput:focus {
+  outline: none;
+  border-color: #ff7500;
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  padding: 0 24px;
+  margin: 16px 0;
+}
+
+.mobileNavLink {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.2s ease;
+}
+
+.mobileNavLink:last-child {
+  border-bottom: none;
+}
+
+.mobileNavLink:hover {
+  color: #ff7500;
+}
+
+.mobileActiveLink {
+  color: #ff7500;
+}
+
+.mobileNavIcon {
+  font-size: 20px;
+  stroke-width: 2.5;
+  width: 24px;
+}
+
+.mobileEmergencyBadge {
+  margin-left: auto;
+  color: #ff4757;
+  font-size: 20px;
+  stroke-width: 2.5;
+}
+
+.mobileServices {
+  padding: 0 24px;
+  margin: 24px 0;
+}
+
+.mobileServicesTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid rgba(255, 117, 0, 0.2);
+}
+
+.mobileServicesGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobileServiceItem {
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.mobileServiceHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  cursor: pointer;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.mobileServiceHeader:hover {
+  background: rgba(255, 117, 0, 0.05);
+}
+
+.mobileServiceIcon {
+  font-size: 20px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 117, 0, 0.08);
+  border-radius: 8px;
+  color: #ff7500;
+}
+
+.mobileServiceName {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  flex: 1;
+}
+
+.mobileExpandButton {
+  background: rgba(255, 117, 0, 0.1);
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #ff7500;
+}
+
+.mobileExpandIcon {
+  font-size: 14px;
+  stroke-width: 3;
+}
+
+.mobileSubServices {
+  background: #fafafa;
+  border-top: 1px solid #f0f0f0;
+  padding: 12px 16px 12px 52px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobileSubServiceItem {
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.mobileSubServiceItem:hover {
+  color: #ff7500;
+  background: rgba(255, 117, 0, 0.05);
+}
+
+.mobileViewMore {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 12px;
+  color: #ff7500;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.mobileViewMore:hover {
+  background: rgba(255, 117, 0, 0.05);
+}
+
+.mobileAuth {
+  padding: 24px;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+  margin-top: auto;
+}
+
+.mobileUserInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.mobileUserAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.mobileUserAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.mobileUserAvatar svg {
+  color: white;
+  font-size: 24px;
+  stroke-width: 2.5;
+}
+
+.mobileUserName {
+  font-weight: 700;
+  font-size: 16px;
+  color: #333;
+}
+
+.mobileUserEmail {
+  font-size: 13px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.mobileLoginBtn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #ff7500 0%, #ff8c00 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 117, 0, 0.2);
+}
+
+.mobileLoginBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 117, 0, 0.3);
+}
+
+.mobileLoginBtn svg {
+  font-size: 20px;
+  stroke-width: 2.5;
+}
+
+.mobileEmergencyBtn {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: calc(100% - 48px);
+  margin: 24px auto;
+  padding: 16px 24px;
+  background: linear-gradient(135deg, #ff4757 0%, #ff6b81 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(255, 71, 87, 0.2);
+}
+
+.mobileEmergencyBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(255, 71, 87, 0.3);
+}
+
+.mobileEmergencyBtn svg {
+  font-size: 24px;
+  stroke-width: 2.5;
+}
+
+.emergencyInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.emergencyTitle {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.emergencyCall {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
